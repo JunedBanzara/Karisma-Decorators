@@ -1,0 +1,333 @@
+.portfolio {
+  background-color: var(--color-ivory);
+  color: var(--color-charcoal);
+  padding-block: var(--section-py);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.portfolio__header {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 3rem;
+  align-items: end;
+  margin-bottom: 3rem;
+}
+
+.portfolio__heading {
+  font-size: clamp(2.6rem, 4.3vw, 4.2rem);
+  margin-top: 1.2rem;
+  max-width: 14ch;
+}
+
+.portfolio__notice {
+  padding: 1.25rem 1.5rem;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--color-ivory-soft);
+}
+
+.portfolio__notice-badge {
+  display: inline-block;
+  font-size: 0.64rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  color: var(--color-brown);
+  margin-bottom: 0.45rem;
+}
+
+.portfolio__notice-text {
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+.portfolio__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.75rem;
+  padding-bottom: 2.5rem;
+  margin-bottom: 3rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.portfolio__filter-btn {
+  position: relative;
+  font-size: 0.78rem;
+  font-weight: 400;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  padding-block: 0.45rem;
+  transition: color 0.3s ease;
+}
+
+.portfolio__filter-btn::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 1px;
+  background-color: var(--color-brown);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s var(--ease-editorial);
+}
+
+.portfolio__filter-btn:hover,
+.portfolio__filter-btn.is-active {
+  color: var(--color-charcoal);
+}
+
+.portfolio__filter-btn.is-active::after {
+  transform: scaleX(1);
+}
+
+/* Asymmetrical Editorial Grid */
+.portfolio__grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: clamp(2rem, 3.2vw, 3.25rem);
+  align-items: start;
+}
+
+.portfolio__item--wide {
+  grid-column: span 7;
+}
+
+.portfolio__item--tall {
+  grid-column: span 5;
+}
+
+.portfolio__item--standard {
+  grid-column: span 6;
+}
+
+.portfolio__card-trigger {
+  width: 100%;
+  text-align: left;
+  display: block;
+}
+
+.portfolio__visual {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  transition: transform 0.65s var(--ease-editorial);
+}
+
+.portfolio__card-trigger:hover .portfolio__visual {
+  transform: translateY(-4px);
+}
+
+.portfolio__card-trigger:hover .arch-plate__drawing {
+  transform: scale(1.04);
+}
+
+.portfolio__hover-pill {
+  position: absolute;
+  top: 1.25rem;
+  right: 1.25rem;
+  z-index: 4;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.9rem;
+  background-color: rgba(32, 30, 27, 0.88);
+  color: var(--color-ivory);
+  border: 1px solid rgba(216, 195, 165, 0.35);
+  font-size: 0.64rem;
+  letter-spacing: 0.16em;
+  opacity: 0;
+  transform: translateY(6px);
+  transition:
+    opacity 0.35s var(--ease-editorial),
+    transform 0.35s var(--ease-editorial);
+}
+
+.portfolio__card-trigger:hover .portfolio__hover-pill {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.portfolio__caption {
+  padding-top: 1.15rem;
+}
+
+.portfolio__caption-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.45rem;
+}
+
+.portfolio__category {
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-taupe);
+}
+
+.portfolio__code {
+  font-size: 0.66rem;
+  letter-spacing: 0.16em;
+  color: var(--text-secondary);
+}
+
+.portfolio__title {
+  font-size: clamp(1.5rem, 2.1vw, 2rem);
+  color: var(--color-charcoal);
+  margin-bottom: 0.25rem;
+}
+
+.portfolio__location {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+/* Project Modal */
+.project-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background-color: rgba(20, 18, 16, 0.82);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(1.25rem, 3vw, 3rem);
+}
+
+.project-modal__panel {
+  position: relative;
+  width: min(1180px, 100%);
+  max-height: 90vh;
+  overflow-y: auto;
+  background-color: var(--color-ivory);
+  color: var(--color-charcoal);
+  padding: clamp(2rem, 4vw, 3.5rem);
+  border: 1px solid rgba(216, 195, 165, 0.35);
+}
+
+.project-modal__close {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border-subtle);
+  color: var(--color-charcoal);
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.project-modal__close:hover {
+  background-color: var(--color-charcoal);
+  color: var(--color-ivory);
+}
+
+.project-modal__grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.project-modal__gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.project-modal__main-shot {
+  aspect-ratio: 16 / 10;
+}
+
+.project-modal__sub-shots {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.project-modal__sub-shot {
+  aspect-ratio: 4 / 3;
+}
+
+.project-modal__title {
+  font-size: clamp(2rem, 3vw, 2.75rem);
+  margin-top: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.project-modal__location {
+  font-size: 0.9rem;
+  color: var(--color-taupe);
+  margin-bottom: 2rem;
+}
+
+.project-modal__section {
+  padding-top: 1.25rem;
+  margin-top: 1.25rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.project-modal__section h4 {
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-taupe);
+  margin-bottom: 0.65rem;
+}
+
+.project-modal__section p {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+}
+
+.project-modal__section ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.project-modal__section li {
+  position: relative;
+  padding-left: 1rem;
+  font-size: 0.94rem;
+  color: var(--color-brown);
+}
+
+.project-modal__section li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.68em;
+  width: 6px;
+  height: 1px;
+  background-color: var(--color-taupe);
+}
+
+.project-modal__cta {
+  margin-top: 2rem;
+}
+
+@media (max-width: 960px) {
+  .portfolio__header {
+    grid-template-columns: 1fr;
+  }
+
+  .portfolio__item--wide,
+  .portfolio__item--tall,
+  .portfolio__item--standard {
+    grid-column: span 12;
+  }
+
+  .project-modal__grid {
+    grid-template-columns: 1fr;
+  }
+}

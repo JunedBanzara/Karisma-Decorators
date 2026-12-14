@@ -1,0 +1,158 @@
+.arch-plate {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 1.5rem;
+  border: 1px solid rgba(48, 37, 31, 0.14);
+  background-color: #E8DFD1;
+  color: var(--color-brown);
+}
+
+.arch-plate--about {
+  background-color: #2A2420;
+  color: var(--color-champagne);
+  border-color: rgba(216, 195, 165, 0.2);
+}
+
+.arch-plate--why {
+  background-color: #30251F;
+  color: var(--color-champagne);
+  border-color: rgba(216, 195, 165, 0.22);
+}
+
+.arch-plate--residential {
+  background-color: #E7DDD0;
+}
+
+.arch-plate--commercial {
+  background-color: #DFD3C2;
+}
+
+.arch-plate--civil {
+  background-color: #D8CBB8;
+}
+
+.arch-plate--ceiling {
+  background-color: #28231F;
+  color: var(--color-champagne);
+  border-color: rgba(216, 195, 165, 0.22);
+}
+
+.arch-plate--carpentry {
+  background-color: #382B24;
+  color: var(--color-champagne);
+  border-color: rgba(216, 195, 165, 0.22);
+}
+
+.arch-plate--finishing {
+  background-color: #EAE2D6;
+}
+
+.arch-plate--portfolio {
+  background-color: #26231F;
+  color: var(--color-champagne);
+  border-color: rgba(216, 195, 165, 0.22);
+}
+
+.arch-plate__grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(to right, currentColor 1px, transparent 1px),
+    linear-gradient(to bottom, currentColor 1px, transparent 1px);
+  background-size: 48px 48px;
+  opacity: 0.045;
+  pointer-events: none;
+}
+
+.arch-plate__drawing {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+  transition: transform 0.7s var(--ease-editorial);
+}
+
+.arch-plate__corner {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border-color: currentColor;
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+.arch-plate__corner--tl {
+  top: 14px;
+  left: 14px;
+  border-top: 1px solid;
+  border-left: 1px solid;
+}
+
+.arch-plate__corner--tr {
+  top: 14px;
+  right: 14px;
+  border-top: 1px solid;
+  border-right: 1px solid;
+}
+
+.arch-plate__corner--bl {
+  bottom: 14px;
+  left: 14px;
+  border-bottom: 1px solid;
+  border-left: 1px solid;
+}
+
+.arch-plate__corner--br {
+  bottom: 14px;
+  right: 14px;
+  border-bottom: 1px solid;
+  border-right: 1px solid;
+}
+
+.arch-plate__meta {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.arch-plate__code {
+  font-size: 0.64rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  opacity: 0.75;
+}
+
+.arch-plate__placeholder-tag {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 0.38rem 0.72rem;
+  font-size: 0.64rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  background-color: rgba(32, 30, 27, 0.86);
+  color: var(--color-champagne);
+  border: 1px solid rgba(216, 195, 165, 0.4);
+}
+
+.arch-plate__label {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  letter-spacing: 0.02em;
+}
+
+.arch-plate__sublabel {
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  opacity: 0.7;
+}

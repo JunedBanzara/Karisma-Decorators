@@ -1,0 +1,93 @@
+.about {
+  background-color: var(--color-ivory);
+  color: var(--color-charcoal);
+  padding-block: var(--section-py);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.about__grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: clamp(3rem, 6vw, 6.5rem);
+  align-items: center;
+}
+
+.about__heading {
+  font-size: clamp(2.6rem, 4.4vw, 4.25rem);
+  color: var(--color-charcoal);
+  margin-top: 1.25rem;
+  margin-bottom: 2.25rem;
+  max-width: 14ch;
+}
+
+.about__year-block {
+  padding-block: 1.5rem;
+  margin-bottom: 2rem;
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.about__year-label {
+  font-size: 0.72rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--color-taupe);
+}
+
+.about__year-display {
+  font-family: var(--font-serif);
+  font-size: clamp(2.1rem, 3.2vw, 3.1rem);
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: var(--color-brown);
+}
+
+.about__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  font-size: 1.02rem;
+  line-height: 1.78;
+  color: var(--text-secondary);
+  max-width: 56ch;
+}
+
+.about__statement {
+  margin-top: 2.25rem;
+  padding-left: 1.25rem;
+  border-left: 2px solid var(--color-taupe);
+}
+
+.about__statement-line {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.45rem;
+  color: var(--color-brown);
+}
+
+.about__visual-frame {
+  aspect-ratio: 4 / 5;
+  width: 100%;
+  box-shadow: 0 28px 60px -30px rgba(32, 30, 27, 0.28);
+}
+
+.about__caption {
+  margin-top: 1rem;
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  color: var(--color-taupe);
+}
+
+@media (max-width: 960px) {
+  .about__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about__visual-frame {
+    aspect-ratio: 16 / 11;
+  }
+}

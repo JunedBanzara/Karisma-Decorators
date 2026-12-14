@@ -1,0 +1,33 @@
+:root {
+  /* Core Brand Palette */
+  --color-ivory: #F5F0E8;
+  --color-ivory-soft: #FAF7F2;
+  --color-champagne: #D8C3A5;
+  --color-taupe: #A58D73;
+  --color-brown: #30251F;
+  --color-charcoal: #201E1B;
+  --color-white: #FFFFFF;
+
+  /* Semantic Tokens */
+  --bg-primary: var(--color-ivory);
+  --bg-dark: var(--color-charcoal);
+  --bg-brown: var(--color-brown);
+  --text-primary: var(--color-charcoal);
+  --text-secondary: #5A5149;
+  --text-muted: var(--color-taupe);
+  --text-on-dark: var(--color-ivory);
+  --border-subtle: rgba(48, 37, 31, 0.14);
+  --border-dark: rgba(245, 240, 232, 0.16);
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Layout & Spacing */
+  --container-max: 1400px;
+  --gutter: clamp(1.5rem, 4vw, 4rem);
+  --section-py: clamp(5.5rem, 9vw, 9.5rem);
+
+  /* Transitions */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}
